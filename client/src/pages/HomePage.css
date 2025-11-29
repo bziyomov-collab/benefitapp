@@ -1,0 +1,64 @@
+/* ФОН всей страницы */
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #6dd5fa, #2980b9);
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+}
+
+/* Основной контейнер */
+.home-container {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 20px;
+  color: white;
+}
+
+/* Заголовок */
+.home-title {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* КАРТОЧКИ ▽ */
+.section-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+}
+
+/* Названия секций */
+.section-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.section-title span {
+  margin-right: 8px;
+}
+
+/* КНОПКИ ▽ */
+.action-btn {
+  margin-top: 8px;
+  padding: 12px 20px;
+  width: 100%;
+  background-color: rgba(255,255,255,0.3);
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 10px;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.2s;
+  backdrop-filter: blur(4px);
+}
+
+.action-btn:hover {
+  background-color: rgba(255,255,255,0.55);
+}

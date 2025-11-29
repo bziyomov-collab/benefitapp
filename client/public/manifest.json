@@ -1,0 +1,20 @@
+{
+  "short_name": "BenefitApp",
+  "name": "BenefitApp — лучшие бонусы",
+  "icons": [
+    {
+      "src": "Benefit 192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "Benefit 512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1C7FF2",
+  "theme_color": "#1C7FF2"
+}
